@@ -14,7 +14,6 @@ Free, keyless, no account layer. Windows 10 and 11, x64. The button below is the
 
 <p align="center">
   <img src="https://img.shields.io/badge/version_0.7.1-16A34A?style=flat-square&cacheSeconds=604800" alt="Version 0.7.1">
-  <img src="https://img.shields.io/badge/DirectX_12-0078D6?style=flat-square&cacheSeconds=604800" alt="DirectX 12">
   <img src="https://img.shields.io/badge/Windows_10_%2F_11-0078D6?style=flat-square&logo=windows&logoColor=white&cacheSeconds=604800" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/x64_only-334155?style=flat-square&cacheSeconds=604800" alt="x64 only">
   <img src="https://img.shields.io/badge/no_key-334155?style=flat-square&cacheSeconds=604800" alt="No key">
